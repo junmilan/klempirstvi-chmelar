@@ -97,13 +97,15 @@
         const dataTitle = item.getAttribute('data-title') || '';
         const dataDesc = item.getAttribute('data-desc') || '';
 
-        if (imagePlaceholder) {
-          var bg = window.getComputedStyle(imagePlaceholder).background;
+        var img = item.querySelector('img');
+        if (img) {
+          lightboxImageEl.src = img.src;
+          lightboxImageEl.alt = img.alt;
+          lightboxImageEl.style.display = '';
+        } else if (imagePlaceholder) {
           lightboxImageEl.style.display = 'none';
-          lightboxImageEl.parentElement.style.background = bg;
-          lightboxImageEl.parentElement.style.width = '100%';
+          lightboxImageEl.parentElement.style.background = window.getComputedStyle(imagePlaceholder).background;
           lightboxImageEl.parentElement.style.aspectRatio = '16/10';
-          lightboxImageEl.parentElement.style.borderRadius = '8px';
         }
 
         lightboxCaptionEl.textContent = dataTitle + (dataDesc ? ' — ' + dataDesc : '');

@@ -13,24 +13,23 @@
 <body>
 
   <!-- ========== HEADER ========== -->
-  <header class="site-header" id="site-header">
+  <header class="header" id="header">
     <div class="container header-inner">
       <a href="#" class="logo" aria-label="Klempířství Chmelař – úvod">
-        Klempířství <span class="accent">Chmelař</span>
+        <img src="img/logo.png" alt="CHB logo" class="logo-img">
+        <span class="logo-text">Klempířství <span class="accent">Chmelař</span></span>
       </a>
-      <nav class="main-nav" id="main-nav" aria-label="Hlavní navigace">
-        <ul class="nav-list">
-          <li><a href="#about" class="nav-link">O nás</a></li>
-          <li><a href="#services" class="nav-link">Služby</a></li>
-          <li><a href="#portfolio" class="nav-link">Reference</a></li>
-          <li><a href="#inquiry" class="nav-link">Poptávka</a></li>
-          <li><a href="#contact" class="nav-link">Kontakt</a></li>
-        </ul>
+      <nav class="nav" id="nav" aria-label="Hlavní navigace">
+        <a href="#about">O nás</a>
+        <a href="#services">Služby</a>
+        <a href="#portfolio">Reference</a>
+        <a href="#inquiry">Poptávka</a>
+        <a href="#kontakt">Kontakt</a>
       </nav>
-      <button class="hamburger" id="hamburger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="main-nav">
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Otevřít menu" aria-expanded="false" aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
     </div>
   </header>
@@ -51,16 +50,13 @@
             <a href="#services" class="btn btn-outline">Naše služby</a>
           </div>
         </div>
-        <div class="hero-image-wrap">
-          <img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?w=800&q=80" alt="Klempířské práce na střeše" class="hero-img" loading="eager">
-        </div>
       </div>
     </section>
 
     <!-- ========== O NÁS ========== -->
     <section class="about section" id="about">
-      <div class="container about-inner">
-        <div class="about-text">
+      <div class="container about-grid">
+        <div class="about-content">
           <p class="eyebrow">O nás</p>
           <h2>Řemeslo, kterému rozumíme</h2>
           <p>
@@ -69,26 +65,32 @@
           <p>
             Spolupracujeme výhradně s osvědčenými dodavateli materiálů a používáme moderní technologie. Naším cílem je poskytnout zákazníkům komplexní servis – od první konzultace a vypracování cenové nabídky až po finální předání díla a záruční servis. Pohybujeme se zejména v regionu Vysočina, ale realizujeme zakázky i v přilehlých krajích.
           </p>
-          <div class="about-stats">
-            <div class="stat-item">
-              <span class="stat-number">15+</span>
-              <span class="stat-label">let zkušeností</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number">500+</span>
-              <span class="stat-label">dokončených projektů</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number accent">Vysočina</span>
-              <span class="stat-label">a okolí</span>
-            </div>
-          </div>
         </div>
         <div class="about-image-wrap">
-          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700&q=80" alt="Klempíř při práci" class="about-img" loading="lazy">
+          <img src="img/galerie.jpg" alt="Klempíř při práci" class="about-img" loading="lazy">
         </div>
       </div>
     </section>
+
+    <!-- ========== STATS PANEL ========== -->
+    <div class="stats-panel">
+      <div class="container stats-inner">
+        <div class="stat-item">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">let zkušeností</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">dokončených projektů</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number accent">Vysočina</span>
+          <span class="stat-label">a okolí</span>
+        </div>
+      </div>
+    </div>
 
     <!-- ========== SLUŽBY ========== -->
     <section class="services section" id="services">
@@ -214,7 +216,7 @@
           <div class="portfolio-item fade-in-el"
                data-title="Rodinný dům – Jihlava"
                data-desc="Kompletní rekonstrukce okapového systému a oplechování říms. Použit titanzinkový plech, záruka 10 let.">
-            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80" alt="Rodinný dům Jihlava" class="portfolio-img" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1635424710928-0544e8512eae?w=600&q=80" alt="Rodinný dům Jihlava" class="portfolio-img" loading="lazy">
             <div class="portfolio-overlay">
               <h3>Rodinný dům – Jihlava</h3>
               <p>Rekonstrukce okapů a oplechování říms</p>
@@ -224,7 +226,7 @@
           <div class="portfolio-item fade-in-el"
                data-title="Bytový dům – Havlíčkův Brod"
                data-desc="Výměna střešní krytiny, nové oplechování atiky a instalace sněhových zábran na bytovém domě o 8 bytových jednotkách.">
-            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Bytový dům Havlíčkův Brod" class="portfolio-img" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Bytový dům Havlíčkův Brod" class="portfolio-img" loading="lazy">
             <div class="portfolio-overlay">
               <h3>Bytový dům – Havlíčkův Brod</h3>
               <p>Výměna krytiny, sněhové zábrany</p>
@@ -234,7 +236,7 @@
           <div class="portfolio-item fade-in-el"
                data-title="Chalupa – Pelhřimov"
                data-desc="Celková rekonstrukce střechy historické chalupy – falcovaný plech, komínové oplechování a nový okapový systém.">
-            <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=600&q=80" alt="Chalupa Pelhřimov" class="portfolio-img" loading="lazy">
+            <img src="Obrazky/obr1.webp" alt="Chalupa Pelhřimov" class="portfolio-img" loading="lazy">
             <div class="portfolio-overlay">
               <h3>Chalupa – Pelhřimov</h3>
               <p>Rekonstrukce historické střechy, falcovaný plech</p>
@@ -244,7 +246,7 @@
           <div class="portfolio-item fade-in-el"
                data-title="Průmyslová hala – Třebíč"
                data-desc="Pokládka trapézového plechu na průmyslové hale 800 m², oplechování světlíků a osazení okapového systému.">
-            <img src="https://images.unsplash.com/photo-1621873495884-845a939892d4?w=600&q=80" alt="Průmyslová hala Třebíč" class="portfolio-img" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1607400201889-565b1ee75f8e?w=600&q=80" alt="Průmyslová hala Třebíč" class="portfolio-img" loading="lazy">
             <div class="portfolio-overlay">
               <h3>Průmyslová hala – Třebíč</h3>
               <p>Trapézový plech 800 m², světlíky</p>
@@ -254,7 +256,7 @@
           <div class="portfolio-item fade-in-el"
                data-title="Rodinný dům – Žďár nad Sázavou"
                data-desc="Montáž nového okapového systému z pozinkovaného plechu, oprava a doplnění klempířských prvků na střeše novostavby.">
-            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80" alt="Rodinný dům Žďár nad Sázavou" class="portfolio-img" loading="lazy">
+            <img src="Obrazky/obr2.jpeg" alt="Rodinný dům Žďár nad Sázavou" class="portfolio-img" loading="lazy">
             <div class="portfolio-overlay">
               <h3>Rodinný dům – Žďár nad Sázavou</h3>
               <p>Nový okapový systém, klempířské prvky</p>
@@ -264,7 +266,7 @@
           <div class="portfolio-item fade-in-el"
                data-title="Obecní budova – Velké Meziříčí"
                data-desc="Oplechování parapetů, říms a atiky obecní budovy. Práce provedeny v koordinaci se stavební firmou během celkové rekonstrukce objektu.">
-            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Obecní budova Velké Meziříčí" class="portfolio-img" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?w=600&q=80" alt="Obecní budova Velké Meziříčí" class="portfolio-img" loading="lazy">
             <div class="portfolio-overlay">
               <h3>Obecní budova – Velké Meziříčí</h3>
               <p>Oplechování parapetů, říms a atiky</p>
@@ -341,71 +343,40 @@
     </section>
 
     <!-- ========== KONTAKT ========== -->
-    <section class="contact section" id="contact">
-      <div class="container contact-inner">
-        <div class="contact-info">
-          <p class="eyebrow">Kde nás najdete</p>
-          <h2>Kontakt</h2>
-          <ul class="contact-list">
-            <li class="contact-item">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" />
-                  <circle cx="12" cy="10" r="3" />
-                </svg>
-              </span>
-              <div>
-                <strong>Adresa</strong>
-                <address>
-                  Chmelař Bohuslav<br />
-                  Ulice 123<br />
-                  586 01 Jihlava<br />
-                  Kraj Vysočina
-                </address>
-              </div>
-            </li>
-            <li class="contact-item">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.39 19a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
-                </svg>
-              </span>
-              <div>
-                <strong>Telefon</strong>
-                <a href="tel:+420123456789">+420 123 456 789</a>
-              </div>
-            </li>
-            <li class="contact-item">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                  <polyline points="22,6 12,13 2,6" />
-                </svg>
-              </span>
-              <div>
-                <strong>E-mail</strong>
-                <a href="mailto:info@klempirstvi-chmelar.cz">info@klempirstvi-chmelar.cz</a>
-              </div>
-            </li>
-            <li class="contact-item">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
-                  <circle cx="12" cy="12" r="10" />
-                  <polyline points="12,6 12,12 16,14" />
-                </svg>
-              </span>
-              <div>
-                <strong>Pracovní doba</strong>
-                <p>Po – Pá: 7:00 – 17:00</p>
-                <p>So: 8:00 – 12:00 (po domluvě)</p>
-                <p>Ne: zavřeno</p>
-              </div>
-            </li>
-          </ul>
-        </div>
-        <div class="contact-map">
-          <div class="map-placeholder image-placeholder" aria-label="Mapa polohy firmy">
-            <span>Mapa – Google Maps</span>
+    <section class="section" id="kontakt">
+      <div class="container">
+        <p class="eyebrow" style="color: var(--copper);">Kde nás najdete</p>
+        <h2>Kontakt</h2>
+        <div class="contact-grid">
+          <div class="contact-details">
+            <div class="contact-item">
+              <label>Adresa</label>
+              <address>
+                Chmelař Bohuslav<br>
+                Ulice 123<br>
+                586 01 Jihlava<br>
+                Kraj Vysočina
+              </address>
+            </div>
+            <div class="contact-item">
+              <label>Telefon</label>
+              <a href="tel:+420123456789">+420 123 456 789</a>
+            </div>
+            <div class="contact-item">
+              <label>E-mail</label>
+              <a href="mailto:info@klempirstvi-chmelar.cz">info@klempirstvi-chmelar.cz</a>
+            </div>
+            <div class="contact-item">
+              <label>Pracovní doba</label>
+              <p>Po – Pá: 7:00 – 17:00</p>
+              <p>So: 8:00 – 12:00 (po domluvě)</p>
+              <p>Ne: zavřeno</p>
+            </div>
+          </div>
+          <div class="contact-map">
+            <div class="map-placeholder" aria-label="Mapa polohy firmy">
+              <span>Mapa – Google Maps</span>
+            </div>
           </div>
         </div>
       </div>
